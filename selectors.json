@@ -1,0 +1,184 @@
+{
+  "_version": 2,
+  "_updated": "2025-05-17",
+  "_note": "Host this file at: https://raw.githubusercontent.com/YOUR_USERNAME/autoskipper-selectors/main/selectors.json",
+
+  "youtube.com": [
+    {
+      "selector": ".ytp-ad-skip-button, .ytp-ad-skip-button-modern, .ytp-skip-ad-button, .ytp-ad-skip-button-container button",
+      "type": "skipAd",
+      "waitForCountdown": true
+    }
+  ],
+
+  "netflix.com": [
+    {
+      "selector": "[data-uia='player-skip-intro'], .skip-intro button, .watch-video--skip-content button",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[data-uia='player-skip-recap'], .skip-recap button",
+      "type": "skipRecap",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[data-uia='player-skip-credits'], .watch-video--skip-content-outro button",
+      "type": "skipOutro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[data-uia='next-episode-seamless-button'], .watch-video--next-episode-link",
+      "type": "nextEpisode",
+      "waitForCountdown": false,
+      "delay": 2000
+    }
+  ],
+
+  "primevideo.com": [
+    {
+      "selector": "[data-testid='skip-intro'], .skipElement, [class*='SkipIntro'], [class*='skip-intro']",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[data-testid='skip-recap'], [class*='SkipRecap']",
+      "type": "skipRecap",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[data-testid='next-episode-button'], [class*='NextEpisode']",
+      "type": "nextEpisode",
+      "waitForCountdown": false,
+      "delay": 1500
+    }
+  ],
+
+  "amazon.com": [
+    {
+      "selector": "[data-testid='skip-intro'], .skipElement",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    }
+  ],
+
+  "disneyplus.com": [
+    {
+      "selector": "[class*='intro-skip'], [class*='IntroSkip'], button[class*='skip']",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[class*='recap-skip'], [class*='RecapSkip']",
+      "type": "skipRecap",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[class*='credits-skip'], [class*='CreditsSkip']",
+      "type": "skipOutro",
+      "waitForCountdown": false
+    }
+  ],
+
+  "hotstar.com": [
+    {
+      "selector": "[class*='skip-intro'], [class*='skipIntro'], .skip-btn, [data-testid='skip-intro']",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[class*='skip-recap'], [class*='skipRecap']",
+      "type": "skipRecap",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[class*='next-episode'], [data-testid='next-episode']",
+      "type": "nextEpisode",
+      "waitForCountdown": false,
+      "delay": 1500
+    }
+  ],
+
+  "jiocinema.com": [
+    {
+      "selector": "[class*='skip-intro'], [class*='SkipIntro'], .skip-button",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[class*='next-episode'], [class*='NextEpisode']",
+      "type": "nextEpisode",
+      "waitForCountdown": false,
+      "delay": 1500
+    }
+  ],
+
+  "sonyliv.com": [
+    {
+      "selector": "[class*='skip-intro'], .skip-intro-btn, [data-skip='intro']",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[class*='next-episode']",
+      "type": "nextEpisode",
+      "waitForCountdown": false,
+      "delay": 1500
+    }
+  ],
+
+  "zee5.com": [
+    {
+      "selector": "[class*='skip-intro'], [class*='SkipIntro'], .skip-intro",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    }
+  ],
+
+  "hulu.com": [
+    {
+      "selector": "[class*='SkipIntro'], [class*='skip-intro'], [aria-label*='Skip Intro']",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[aria-label*='Skip Ad'], [class*='SkipAd']",
+      "type": "skipAd",
+      "waitForCountdown": true
+    }
+  ],
+
+  "max.com": [
+    {
+      "selector": "[class*='SkipIntro'], [class*='skip-intro'], button[class*='skip']",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[class*='SkipRecap'], [class*='skip-recap']",
+      "type": "skipRecap",
+      "waitForCountdown": false
+    }
+  ],
+
+  "peacocktv.com": [
+    {
+      "selector": "[class*='skip-intro'], [class*='SkipIntro']",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    },
+    {
+      "selector": "[class*='skip-ad'], [aria-label*='Skip Ad']",
+      "type": "skipAd",
+      "waitForCountdown": true
+    }
+  ],
+
+  "paramountplus.com": [
+    {
+      "selector": "[class*='skip-intro'], [class*='SkipIntro'], .cu-player-skip-intro",
+      "type": "skipIntro",
+      "waitForCountdown": false
+    }
+  ]
+}
